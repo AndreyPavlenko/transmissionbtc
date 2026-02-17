@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">Transmission BTC</string>
+    <string name="start">开始</string>
+    <string name="stop">停止</string>
+    <string name="webui">网页界面</string>
+    <string name="new_folder">新建</string>
+    <string name="settings_dir">设置目录</string>
+    <string name="download_dir">下载目录</string>
+    <string name="watch_interval">扫描间隔（秒）（可选）</string>
+    <string name="add_watch_dir">添加监视目录</string>
+    <string name="watch_dir">监视目录</string>
+    <string name="enable_upnp">启用UPnP内容目录</string>
+    <string name="http_port">HTTP端口</string>
+    <string name="enable_rpc">启用RPC</string>
+    <string name="enable_rpc_whitelist">启用RPC白名单</string>
+    <string name="rpc_port">RPC端口</string>
+    <string name="enable_alt_web_ui">启用备选Web界面</string>
+    <string name="start_foreground">前台运行</string>
+    <string name="start_on_boot">开机启动</string>
+    <string name="boot_delay">启动延迟（秒）</string>
+    <string name="wifi_eth_only">仅WiFi/以太网</string>
+    <string name="wifi_eth_only_ssid">允许的SSID</string>
+    <string name="increase_so_buf">增大套接字缓冲区（需要root）</string>
+    <string name="enable_seq_download">启用顺序下载</string>
+    <string name="auth_required">需要身份验证</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="paused">已暂停</string>
+    <string name="verifying_data">正在验证本地数据</string>
+    <string name="torrent_link">Torrent或磁力链接</string>
+    <string name="folder_name">文件夹名称</string>
+
+    <string name="encr_mode">加密模式</string>
+    <string name="encr_mode_allow">允许加密</string>
+    <string name="encr_mode_prefer">首选加密</string>
+    <string name="encr_mode_require">需要加密</string>
+
+    <string name="proxy_enable">启用代理</string>
+    <string name="proxy_all">全部</string>
+    <string name="proxy_http">HTTP</string>
+    <string name="proxy_https">HTTPS</string>
+    <string name="proxy_no">无代理</string>
+    <string name="proxy_all_hint">http://host:80</string>
+    <string name="proxy_http_hint">https://host:443</string>
+    <string name="proxy_https_hint">https://user:pass@host:443</string>
+    <string name="proxy_no_hint">localhost, 127.0.0.1</string>
+
+    <string name="download">下载</string>
+    <string name="open">打开</string>
+    <string name="enqueue">加入队列</string>
+    <string name="open_with">打开方式</string>
+    <string name="download_with_transmission">使用Transmission BTC下载</string>
+    <string name="open_with_transmission">使用Transmission BTC打开</string>
+
+    <string name="title_downloads">下载</string>
+    <string name="title_settings">设置</string>
+    <string name="title_watch_dirs">监视目录</string>
+    <string name="title_proxy">代理设置</string>
+    <string name="title_about">关于</string>
+
+    <string name="notif_running1">运行中</string>
+    <string name="notif_running2">运行中：%s</string>
+    <string name="notif_suspended1">已挂起</string>
+    <string name="notif_suspended2">已挂起：%s</string>
+
+    <string name="about_html"><![CDATA[<H1 align="center">Transmission BitTorrent 客户端</H1>
+        <p>Transmission 是一个功能强大且极其轻量快速的 BitTorrent 客户端。它具备您所期望的 BitTorrent 客户端功能：加密、Web 界面、Peer Exchange、磁力链接、DHT、µTP、UPnP 和 NAT-PMP 端口转发、Web种子支持、Tracker编辑、全局和每Torrent速度限制等。</p>
+        <p>本应用是 Transmission 守护进程的 Android 移植版本，并进行了一些增强和补充。该守护进程作为 Android 服务在后台运行。要与守护进程通信，您可以使用内置的 Web 界面或任何您选择的 Transmission 远程工具。</p>
+        <p>有关 Transmission 客户端的更多信息，请参考 Transmission 项目的官方网站 - <a href="https://transmissionbt.com/">https://transmissionbt.com/</a>。</p><br/>
+        <p><b>作者：</b> Andrey Pavlenko
+        <p><b>版本：</b> %1$s (%2$d)
+        <p><b>Transmission 版本：</b> %3$s
+        ]]>
+    </string>
+
+    <string name="menu_add_file">添加文件</string>
+    <string name="menu_add_link">添加链接</string>
+    <string name="menu_play">播放</string>
+    <string name="menu_pause">暂停</string>
+    <string name="menu_suspend">挂起</string>
+    <string name="menu_resume">恢复</string>
+    <string name="menu_verify">验证</string>
+    <string name="menu_set_location">设置位置</string>
+    <string name="menu_remove">移除种子</string>
+    <string name="menu_remove_and_trash">移除种子及数据</string>
+    <string name="menu_expand">展开</string>
+    <string name="menu_collapse">折叠</string>
+    <string name="menu_new_folder">新建文件夹</string>
+
+    <string name="err_dir_not_writable">目录不可写：%s</string>
+    <string name="err_no_persist_perm">未授予持久化读写权限</string>
+    <string name="err_no_persist_perm_arg">未授予持久化读写权限：%s</string>
+    <string name="err_failed_to_get_path">获取真实路径失败：%s</string>
+    <string name="err_create_dir">创建目录失败：%s</string>
+    <string name="err_failed_to_open_url">打开URL失败：%s</string>
+    <string name="err_check_root_failed">无法获取root权限</string>
+    <string name="err_no_torrent_file">未指定Torrent文件</string>
+    <string name="err_failed_to_open_torrent_file">打开Torrent文件失败：%s</string>
+    <string name="err_failed_to_open_playlist">打开播放列表失败</string>
+    <string name="err_failed_to_open_torrent">打开Torrent失败：%s</string>
+    <string name="err_failed_to_parse_torrent_file">解析Torrent文件失败</string>
+    <string name="err_failed_to_load_torrent">加载Torrent失败：%s</string>
+    <string name="err_failed_to_load_magnet">加载磁力链接失败：%s</string>
+    <string name="err_torrent_already_added">Torrent已添加</string>
+    <string name="err_service_not_started">Transmission服务未启动</string>
+    <string name="err_failed_to_start_transmission">启动Transmission服务失败</string>
+    <string name="err_failed_to_start_http_server">启动HTTP服务器失败：%s</string>
+    <string name="err_timeout_exceeded">超时</string>
+
+    <string name="msg_select_file">请至少选择一个文件</string>
+    <string name="msg_no_files_in_torrent">该Torrent没有文件</string>
+    <string name="msg_enter_link">请输入链接</string>
+    <string name="msg_playlist_copied">播放列表URL已复制到剪贴板</string>
+
+    <string name="location_perm_title">位置权限</string>
+    <string name="location_perm_msg">访问设备位置是“允许的SSID”功能所必需的。如果您不打算使用此功能，可以拒绝权限请求。</string>
+</resources>
